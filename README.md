@@ -21,7 +21,7 @@ Run `npm run check` to check JavaScript syntax.
 - `js/portfolio.js`: progressive contribution filtering, the footer year, and scroll-reveal animations. All contributions and links remain available without JavaScript.
 - `img/`: existing project screenshots and the favicon. Keep filename capitalization exact for case-sensitive hosts.
 
-Career content is based on the supplied Google Docs CV. Current roles, part-time status, dates, achievements, and contact details follow that source. The MSc entry has been omitted at the owner’s request. The professional work summaries replace the early demo projects; original screenshots remain in `img/` but are no longer displayed. The Panoptes contribution link comes from the current CV. KaDE and BaJor pull-request links filter the public Zooniverse repositories to author `Tooyosi`; authored PRs were verified through GitHub search. There is no contact form or external font dependency.
+Career content is based on the supplied Google Docs CV. Current roles, dates, achievements, and contact details follow that source. ShortPoint is presented without an employment-hours label at the owner’s request. The MSc entry has been omitted at the owner’s request. The professional work summaries replace the early demo projects; original screenshots remain in `img/` but are no longer displayed. The Panoptes contribution link comes from the current CV. KaDE and BaJor pull-request links filter the public Zooniverse repositories to author `Tooyosi`; authored PRs were verified through GitHub search. There is no contact form or external font dependency.
 
 Before future publication, review any changing employment or education details against the current CV.
 
